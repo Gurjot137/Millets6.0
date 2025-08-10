@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ragi-porridge",
+    "title": "Ragi Porridge",
+    "image": {
+      "webp": "/images/ragi-porridge.webp",
+      "jpg": "/images/ragi-porridge.jpg"
+    },
+    "excerpt": "Hearty ragi porridge.",
+    "content": "<p>Soak and cook with water; sweeten to taste.</p>"
+  },
+  {
+    "id": "bajra-roti",
+    "title": "Bajra Roti",
+    "image": {
+      "webp": "/images/bajra-roti.webp",
+      "jpg": "/images/bajra-roti.jpg"
+    },
+    "excerpt": "Traditional bajra rotis.",
+    "content": "<p>Mix flour with hot water, knead, roll and cook.</p>"
+  },
+  {
+    "id": "foxtail-upma",
+    "title": "Foxtail Millet Upma",
+    "image": {
+      "webp": "/images/foxtail-upma.webp",
+      "jpg": "/images/foxtail-upma.jpg"
+    },
+    "excerpt": "Savory upma made with foxtail millet.",
+    "content": "<p>Roast millet, temper, add water and cook till fluffy.</p>"
+  }
+]

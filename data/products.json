@@ -1,0 +1,90 @@
+[
+  {
+    "id": "kodo-millet",
+    "name": "Kodo Millet",
+    "category": "Millets",
+    "image": {
+      "webp": "/images/kodo-millet.webp",
+      "jpg": "/images/kodo-millet.jpg"
+    },
+    "price": "xxx",
+    "description": "Kodo millet — earthy-flavoured small grain."
+  },
+  {
+    "id": "foxtail-millet",
+    "name": "Foxtail Millet",
+    "category": "Millets",
+    "image": {
+      "webp": "/images/foxtail-millet.webp",
+      "jpg": "/images/foxtail-millet.jpg"
+    },
+    "price": "xxx",
+    "description": "Foxtail millet — light and versatile."
+  },
+  {
+    "id": "barnyard-millet",
+    "name": "Barnyard Millet",
+    "category": "Millets",
+    "image": {
+      "webp": "/images/barnyard-millet.webp",
+      "jpg": "/images/barnyard-millet.jpg"
+    },
+    "price": "xxx",
+    "description": "Barnyard millet — quick-cooking."
+  },
+  {
+    "id": "little-millet",
+    "name": "Little Millet",
+    "category": "Millets",
+    "image": {
+      "webp": "/images/little-millet.webp",
+      "jpg": "/images/little-millet.jpg"
+    },
+    "price": "xxx",
+    "description": "Little millet — soft and nutritious."
+  },
+  {
+    "id": "browntop-millet",
+    "name": "Browntop Millet",
+    "category": "Millets",
+    "image": {
+      "webp": "/images/browntop-millet.webp",
+      "jpg": "/images/browntop-millet.jpg"
+    },
+    "price": "xxx",
+    "description": "Browntop millet — hearty and traditional."
+  },
+  {
+    "id": "oil-safflower",
+    "name": "Safflower Seed Oil",
+    "category": "Oils",
+    "image": {
+      "webp": "/images/millet-og.webp",
+      "jpg": "/images/millet-og.jpg"
+    },
+    "price": "xxx",
+    "description": "Safflower seed oil — cold-pressed."
+  },
+  {
+    "id": "palm-jaggery",
+    "name": "Palm Jaggery (Powder)",
+    "category": "Others",
+    "image": {
+      "webp": "/images/millet-og.webp",
+      "jpg": "/images/millet-og.jpg"
+    },
+    "price": "xxx",
+    "description": "Unrefined palm jaggery."
+  },
+  {
+    "id": "copper-plate-bottle",
+    "name": "Copper Plate (Bottle-sized)",
+    "category": "Others",
+    "image": {
+      "webp": "/images/millet-og.webp",
+      "jpg": "/images/millet-og.jpg"
+    },
+    "price": "xxx",
+    "description": "Copper water purifier — bottle size."
+  }
+]
